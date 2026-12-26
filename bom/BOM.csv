@@ -1,4 +1,5 @@
 Designator,Component / Value,Package,Qty,URL,Unit Price (USD),Ext. Price (USD)
+Driver Board, PCB, -, 1, https://jlcpcb.com/, 2, 10 (including shipping)
 U5,Raspberry Pi Pico,DIP-40,1,https://www.daraz.com.bd/products/rp2040-arm-i550994810-s2583738165.html?,6,6 (This comes in minimum 1 piece)
 U4,TB6612FNG Dual Motor Driver,SSOP-24,1,https://www.lcsc.com/product-detail/C141517.html,1.15,1.15 (This comes in minimum 1 piece)
 U3,MP1584EN Buck Converter IC,SOIC-8-EP,1,https://www.lcsc.com/product-image/C49367328.html,0.91,0.91 (This comes in minimum 1 piece) 
