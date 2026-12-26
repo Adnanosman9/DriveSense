@@ -105,6 +105,7 @@ Downlaod this directory, this one includes `DriveSense.kicad_sym`, `DriveSense.p
 
 | Designator | Component / Value | Package | Qty | Unit Price (USD) | Ext. Price (USD) | Link |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- |
+| Driver Board | PCB | - | 1 | 2 | 10 (including shipping) | https://jlcpcb.com/ |
 | U5 | Raspberry Pi Pico | DIP-40 | 1 | 6 | 6 (This comes in minimum 1 piece) | [Link](https://www.daraz.com.bd/products/rp2040-arm-i550994810-s2583738165.html?) |
 | U4 | TB6612FNG Dual Motor Driver | SSOP-24 | 1 | 1.15 | 1.15 (This comes in minimum 1 piece) | [Link](https://www.lcsc.com/product-detail/C141517.html) |
 | U3 | MP1584EN Buck Converter IC | SOIC-8-EP | 1 | 0.91 | 0.91 (This comes in minimum 1 piece) | [Link](https://www.lcsc.com/product-image/C49367328.html) |
