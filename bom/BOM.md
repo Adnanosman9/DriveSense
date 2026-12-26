@@ -24,7 +24,7 @@
 | C1, C2, C5, C6 | Ceramic Capacitor (22uF, 25V) | 805 | 4 | 0.0618 | 1.24 (This comes in minimum 20 package) | [Link](https://www.lcsc.com/product-detail/C45783.html) |
 | C3 | Ceramic Capacitor (150pF, 50V) | 805 | 1 | 0.0119 | 0.6 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C107111.html?) |
 | C4, C7, C9-C13 | Ceramic Capacitor (100nF, 50V) | 805 | 7 | 0.0123 | 0.62 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C49678.html) |
-| J1, J2, J3 | 2-Pin Screw Terminal (5.08mm) | THT P=5.08mm | 3 | 0.231 | 1.16 (This comes in minimum 5 package) | [Link](https://www.lcsc.com/product-detail/C99101.html?) |
+| J1, J2, J3 | 2-Pin connector | THT | 3 | 0.231 | 1.16 (This comes in minimum 5 package) | [Link](https://www.lcsc.com/product-detail/C99101.html?) |
 | J7, J8, J9, J10 | 4-Pin Vertical Header (2.54mm) | THT P=2.54mm | 4 | 0.0505 | 0.51 (This comes in minimum 10 package) | [Link](https://www.lcsc.com/product-detail/C144395.html) |
 | **Total** | | | **48** | **$11.24** | **$21.14** | |
 
