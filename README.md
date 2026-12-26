@@ -49,21 +49,6 @@ The board is made using Kicad 10
 The PCB is 62mm in width and 60mm in length
 
 
-## Visual
-
-To make its visuals I used Blender. 
-
-I did not fully design the environment in the Blender.
-
-I used opencode via MCP server and it's free. 
-
-I followed this [YouTube](https://youtu.be/JOQC5zm94Mc?si=cyJAkr_jVyUI_svD) video to set up the MCP server. 
-
-you can set it up. I will include my blender files in the repo. 
-
-<img width="1920" height="1080" alt="Drivesense_demo" src="https://github.com/user-attachments/assets/a7e64255-29c0-48d6-85b7-a3b0cda5ba1a" />
-
-
 ## How to Use It
 
 ### 1. Wiring
