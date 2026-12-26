@@ -1,3 +1,5 @@
+### Note for Hackclub reviewer: Hi! I forgot to mention this during submission. I used AI to make the firmware. And the firmware was made in Google, not in my code editor, so the tracked time is pure hardware building time and journal and README writing time. So, the firmware time is not included in the tracked time. 
+
 # DriveSense
 
 <img width="1800" height="1200" alt="Drivesense_studio" src="https://github.com/user-attachments/assets/500a27cb-855c-4dc5-8b16-d9a13c76c209" />
