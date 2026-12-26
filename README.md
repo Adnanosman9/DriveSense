@@ -83,7 +83,8 @@ Downlaod this directory, this one includes `DriveSense.kicad_sym`, `DriveSense.p
 ### 2. Add the Schematic Symbol
 1. Open your project in KiCad and go to **Preferences → Manage Symbol Libraries**.
 
-[img here]
+<img width="1276" height="840" alt="Screenshot 2026-12-25 220019" src="https://github.com/user-attachments/assets/5c4f6c03-9f1e-43b3-9f49-d46cc2d5441c" />
+
 
 2. Under the **Project Specific Libraries** tab, click the folder icon below and go to your project directory where you copied the `DriveSense_library`. Go to it and Select `DriveSense.kicad_sym`. Click `ok` below. 
 
@@ -124,7 +125,7 @@ Downlaod this directory, this one includes `DriveSense.kicad_sym`, `DriveSense.p
 | C1, C2, C5, C6 | Ceramic Capacitor (22uF, 25V) | 805 | 4 | 0.0618 | 1.24 (This comes in minimum 20 package) | [Link](https://www.lcsc.com/product-detail/C45783.html) |
 | C3 | Ceramic Capacitor (150pF, 50V) | 805 | 1 | 0.0119 | 0.6 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C107111.html?) |
 | C4, C7, C9-C13 | Ceramic Capacitor (100nF, 50V) | 805 | 7 | 0.0123 | 0.62 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C49678.html) |
-| J1, J2, J3 | 2-Pin Screw Terminal (5.08mm) | THT P=5.08mm | 3 | 0.231 | 1.16 (This comes in minimum 5 package) | [Link](https://www.lcsc.com/product-detail/C99101.html?) |
+| J1, J2, J3 | 2-Pin connector | THT | 3 | 0.231 | 1.16 (This comes in minimum 5 package) | [Link](https://www.lcsc.com/product-detail/C99101.html?) |
 | J7, J8, J9, J10 | 4-Pin Vertical Header (2.54mm) | THT P=2.54mm | 4 | 0.0505 | 0.51 (This comes in minimum 10 package) | [Link](https://www.lcsc.com/product-detail/C144395.html) |
 | **Total** | | | **48** | **$11.24** | **$21.14** | |
 
