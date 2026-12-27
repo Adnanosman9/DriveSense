@@ -124,13 +124,13 @@ Downlaod this directory, this one includes `DriveSense.kicad_sym`, `DriveSense.p
 | R8, R9 | Resistor (4.7k) | 805 | 2 | 0.0024 | 0.24 (This comes in minimum 100 package) | [Link](https://www.lcsc.com/product-detail/C17673.html?) |
 | R15 | Resistor (51k) | 805 | 1 | 0.0041 | 0.41 (This comes in minimum 100 package) | [Link](https://www.lcsc.com/product-detail/C2889458.html) |
 | R16 | Resistor (330 Ohm) | 805 | 1 | 0.0029 | 0.29 (This comes in minimum 100 package) | [Link](https://www.lcsc.com/product-detail/C17630.html?) |
-| C8, C14 | Electrolytic Capacitor (100uF, 25V) | D6.3xL7.7mm | 2 | 0.0365 | 0.73 (This comes in minimum 20 package) | [Link](https://www.lcsc.com/product-detail/C970685.html) |
-| C1, C2, C5, C6 | Ceramic Capacitor (22uF, 25V) | 805 | 4 | 0.0618 | 1.24 (This comes in minimum 20 package) | [Link](https://www.lcsc.com/product-detail/C45783.html) |
+| C1, C2, C5, C6, c8, c14 | Ceramic Capacitor (22uF, 25V) | 805 | 6 | 0.0618 | 1.24 (This comes in minimum 20 package) | [Link](https://www.lcsc.com/product-detail/C45783.html) |
 | C3 | Ceramic Capacitor (150pF, 50V) | 805 | 1 | 0.0119 | 0.6 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C107111.html?) |
 | C4, C7, C9-C13 | Ceramic Capacitor (100nF, 50V) | 805 | 7 | 0.0123 | 0.62 (This comes in minimum 50 package) | [Link](https://www.lcsc.com/product-detail/C49678.html) |
 | J1, J2, J3 | 2-Pin connector | THT | 3 | 0.231 | 1.16 (This comes in minimum 5 package) | [Link](https://www.lcsc.com/product-detail/C99101.html?) |
 | J7, J8, J9, J10 | 4-Pin Vertical Header (2.54mm) | THT P=2.54mm | 4 | 0.0505 | 0.51 (This comes in minimum 10 package) | [Link](https://www.lcsc.com/product-detail/C144395.html) |
 | **Total** | | | **48** | **$11.24** | **$21.14** | |
+
 
 
 **Totals:** Unit Price sum = $11.24, Ext. Price sum = $21.14
